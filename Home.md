@@ -1,3 +1,1 @@
-![](<img src="me.jpg" alt"" width="300" height="400">)
-
-<img src="bread.png" alt"" width="300" height="300">
+![me](https://user-images.githubusercontent.com/71612687/94757453-40963500-0368-11eb-9503-418c8db5490e.JPG)
